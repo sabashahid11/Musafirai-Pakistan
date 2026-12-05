@@ -1,0 +1,14 @@
+activity,unit,group_capacity,cost_low,cost_high,note
+Hiking,per_group,6,3000,8000,Local guide or porter for a day hike; multi-day treks cost more.
+Camping,per_person,1,1500,4000,"Tent hire, camp fees and bedding."
+Sightseeing,per_person,1,500,2000,Entry tickets and local guide tips.
+Photography,per_person,1,0,1000,Mostly free; extras such as guided photo walks.
+Relaxation,per_person,1,500,3000,"Picnic spots, day passes and small extras."
+Boating,per_person,1,500,2000,Boat or ferry rides.
+Jeep Safari,per_group,4,8000,25000,Hired 4x4 for the day; the rate is per vehicle.
+Culture & Heritage,per_person,1,500,2500,"Museum and fort tickets, plus guides."
+Local Food,per_person,1,1000,3000,Extra tasting meals beyond the daily food budget.
+Wildlife,per_person,1,1000,4000,Park entry fees and guides.
+Stargazing,per_person,1,0,1500,Camp set-up; otherwise mostly free.
+Snow Activities,per_person,1,2000,6000,"Gear hire, sledging, chairlift or ski lessons."
+Beach Activities,per_person,1,1000,4000,Camel or boat rides and simple water sports.
