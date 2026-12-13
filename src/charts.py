@@ -97,7 +97,7 @@ def fig_radar(df: pd.DataFrame, names: list[str]) -> go.Figure:
         "Season length": df["n_best_months"] / 12,
         "Activity variety": df["n_activities"] / max(df["n_activities"].max(), 1),
         "Hidden-gem factor": df["offbeat_score"],
-    }, index=df["name"])
+    }).set_axis(df["name"].to_numpy())  # positional: avoid re-indexing the Series by name (gave all-NaN)
     cats = list(feats.columns)
     fig = go.Figure()
     for n in names:

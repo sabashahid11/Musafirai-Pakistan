@@ -70,5 +70,5 @@ def build_map(df: pd.DataFrame, focus: str | None = None, extra_places: list[dic
 
 
 def map_html(m) -> str:
-    """Standalone HTML for embedding with ``streamlit.components.v1.html``."""
+    """Standalone HTML for embedding in an iframe."""
     return m.get_root().render()

@@ -1,0 +1,12 @@
+# Render Blueprint: New > Blueprint, pick this repo, then add GEMINI_API_KEY when asked.
+services:
+  - type: web
+    name: musafir-pakistan
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash

@@ -102,7 +102,7 @@ ENV_COLORS = {
 
 # ---------------------------------------------------------------- external services
 GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash"
 OPEN_METEO_URL = "https://api.open-meteo.com/v1/forecast"
 OPENTRIPMAP_URL = "https://api.opentripmap.com/0.1/en/places/radius"
 
