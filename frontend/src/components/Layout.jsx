@@ -87,7 +87,7 @@ export default function Layout() {
       {!isChat && (
         <footer className="mt-16 border-t border-sand-200 bg-white">
           <div className="mx-auto flex max-w-7xl flex-col gap-3 px-6 py-8 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
-            <div className="flex items-center gap-3"><Logo /><span>Data Science Lab project · Fall 2026</span></div>
+            <div className="flex items-center gap-3"><Logo /></div>
             <p className="max-w-xl">Costs, seasons and scores are curated estimates. Photos from Wikimedia Commons; weather by Open-Meteo; maps © OpenStreetMap contributors. Always check local conditions before you travel.</p>
           </div>
         </footer>
